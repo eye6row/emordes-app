@@ -62,3 +62,27 @@ h2{font-family:"Didot","Bodoni 72",Georgia,serif;font-size:34px;line-height:1;te
 .prev{left:0}.next.lbn,.lbn.next{right:0}
 @media(min-width:700px){.grid{columns:3}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+[hidden]{display:none!important}
+.funding-summary{margin-top:20px}
+.funding-raised{font:italic 56px/1.1 "Didot","Bodoni 72",Georgia,serif;margin-top:18px;font-variant-numeric:tabular-nums}
+#funding-progress{display:block;width:100%;height:12px;accent-color:var(--ink);margin:20px 0 14px;border:1px solid var(--ink);border-radius:99px;overflow:hidden;background:var(--bone2)}
+#funding-progress::-webkit-progress-bar{background:var(--bone2)}
+#funding-progress::-webkit-progress-value{background:var(--ink)}
+#funding-progress::-moz-progress-bar{background:var(--ink)}
+.funding-heading{font-size:26px;margin:30px 0 14px}
+.funding-form{display:grid;gap:16px;scroll-margin-top:65px}
+.funding-form label{display:grid;gap:7px;font:11px ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;min-width:0}
+.funding-form input,.funding-form select,.funding-form textarea{width:100%;min-width:0;min-height:46px;background:var(--bone);border:1px solid var(--dim);border-radius:12px;padding:11px;color:var(--ink);font:16px "Helvetica Neue",Helvetica,Arial,sans-serif;user-select:text}
+.funding-form textarea{resize:vertical}
+.funding-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.funding-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.funding-secondary{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+#funding h3{font:italic 25px "Didot","Bodoni 72",Georgia,serif;margin:10px 0;overflow-wrap:anywhere}
+.funding-amount{font-size:22px;font-variant-numeric:tabular-nums}
+.funding-entry{margin-top:12px}.funding-entry .fine{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}
+.funding-total{display:grid;gap:8px;padding:12px 0;border-bottom:1px solid var(--bone2);font-size:13px}
+.funding-total:last-child{border-bottom:0}.funding-total>span:first-child{text-transform:capitalize}
+.funding-pipeline{display:grid;gap:12px;margin-top:16px}.funding-pipeline .btn{display:inline-block;margin-top:14px}
+#funding :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+@media(max-width:360px){.tabs button{font-size:9px;letter-spacing:0}.funding-raised{font-size:46px}}

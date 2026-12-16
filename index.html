@@ -103,6 +103,34 @@
 <p class="mono dim sp">Shoe loans, press, collabs, and drop list. All by email.</p>
 </section>
 
+<section class="view" id="funding" aria-label="Funding">
+<p class="mono">FUNDING / 2027</p><h1 class="script">Make it happen</h1>
+<article class="card funding-summary"><p class="mono">GOAL $10,000 / OCT 31, 2027</p>
+<p class="funding-raised" id="funding-raised">$0</p><p class="fine">received toward $10,000</p>
+<progress id="funding-progress" max="100" value="0" aria-label="Funding goal progress">0%</progress>
+<p id="funding-pace"></p><p class="meta"><span id="funding-track"></span></p><p class="fine" id="funding-pledged"></p>
+<p class="fine">Pace uses received funds and the time left through October 31. On track follows a straight-line plan starting December 16, 2026.</p></article>
+<p class="fine">Saved only in this browser, not shared between JH and Iz. Clearing browser data removes entries.</p>
+<h2 class="funding-heading">Add funding</h2><form class="card funding-form" id="funding-form">
+<label>Date<input name="date" type="date" required></label>
+<label>Source<input name="source" maxlength="120" required placeholder="Who or where it came from"></label>
+<div class="funding-fields"><label>Type<select name="type"><option>tickets</option><option>sponsor</option><option>gig</option><option>drop</option><option>workshop</option><option>grant</option><option>donation</option></select></label>
+<label>Amount ($)<input name="amount" type="number" inputmode="decimal" min="0.01" max="10000000" step="0.01" required></label></div>
+<label>Status<select name="status"><option value="received">Received</option><option value="pledged">Pledged</option></select></label>
+<label>Note<textarea name="note" maxlength="2000" rows="3"></textarea></label>
+<div class="funding-actions"><button class="btn" id="funding-save" type="submit">Add entry</button><button class="btn funding-secondary" id="funding-cancel" type="button" hidden>Cancel edit</button></div>
+<p class="fine" role="status" id="funding-notice" aria-live="polite"></p></form>
+<h2 class="funding-heading">Entries</h2><div id="funding-entries"></div>
+<h2 class="funding-heading">By type</h2><div class="card" id="funding-totals"></div>
+<h2 class="funding-heading">Pipeline</h2><p class="fine">Planning opportunities, not confirmed income. Check current terms before applying.</p>
+<div class="funding-pipeline">
+<article class="card"><p class="mono">GRANT / NEXT CYCLE TBA</p><h3>Balay Kreative</h3><p class="fine">Watch for the next grant cycle and application deadline.</p></article>
+<article class="card"><p class="mono">FISCAL SPONSOR / NO DEADLINE SET</p><h3>Fractured Atlas</h3><p class="fine">Budget $10/month plus 8%. Fiscal sponsorship route for eligible projects.</p></article>
+<article class="card"><p class="mono">GRANT / QUARTERLY</p><h3>Zellerbach Community Arts</h3><p class="fine">Needs a fiscal sponsor. Confirm the next quarterly deadline.</p></article>
+<article class="card"><p class="mono">TICKETS / JUNE 12, 2027</p><h3>June 12 runway show</h3><p class="fine">Plan 30 presale tickets at $30, then $40 general admission. Paid ticket setup is pending.</p><a class="btn" href="https://luma.com/0bpjw0qt" target="_blank" rel="noopener">Open event</a></article>
+<article class="card"><p class="mono">SPONSORS / TARGET JUNE 12, 2027</p><h3>Show sponsorship</h3><p class="fine">Proposed tiers of $250 / $500 / $1,000. Add commitments as pledged, then update to received when paid.</p></article>
+<article class="card"><p class="mono">GIG / ONGOING</p><h3>Upwork visual merchandising</h3><p class="fine">Packages at $75 / $150 / $300.</p><a class="btn" href="https://www.upwork.com/services/product/2133289797241894426" target="_blank" rel="noopener">Open gig</a></article>
+</div></section>
 </main>
 
 <nav class="tabs" aria-label="Main">
@@ -110,6 +138,7 @@
 <button data-go="archive"><svg aria-hidden="true"><use href="#star"/></svg><span>Archive</span></button>
 <button data-go="events"><svg aria-hidden="true"><use href="#star"/></svg><span>Events</span></button>
 <button data-go="drops"><svg aria-hidden="true"><use href="#star"/></svg><span>Drops</span></button>
+<button data-go="funding"><svg aria-hidden="true"><use href="#star"/></svg><span>Funding</span></button>
 <button data-go="contact"><svg aria-hidden="true"><use href="#star"/></svg><span>Contact</span></button>
 </nav>
 
@@ -121,4 +150,5 @@
 <p class="mono" id="lbc"></p>
 </div>
 <script src="app.js"></script>
+<script src="funding.js"></script>
 </body></html>
